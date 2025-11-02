@@ -2,6 +2,7 @@ import express from "express";
 import { Client, GatewayIntentBits } from "discord.js";
 import cors from "cors";
 import dotenv from "dotenv";
+app.use(express.static('public'));
 
 dotenv.config();
 
@@ -117,3 +118,4 @@ app.get("/status", (req, res) => {
 client.login(process.env.DISCORD_TOKEN);
 
 app.listen(3000, () => console.log("Server running on port 3000"));
+
